@@ -41,7 +41,7 @@
 ![theme screenshot green](https://github.com/Germain-Gadel/4-colours/raw/master/images/Green.png)
 
 ## Install
-press `ctl/command + p` to launch the command palette then run
+press `Ctrl+P` (`Cmd+P` on macOS) to open Quick Open, then run
 ```
 ext install gpem.4-colours
 ```

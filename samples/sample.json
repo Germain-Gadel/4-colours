@@ -1,0 +1,10 @@
+{
+    "name": "keys are blue, string values are light grey",
+    "count": 3,
+    "enabled": true,
+    "missing": null,
+    "nested": {
+        "list": [1, 2, [3, [4]]]
+    },
+    "name": "duplicate key on purpose: orange warning squiggle"
+}

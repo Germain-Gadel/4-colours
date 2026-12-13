@@ -2,3 +2,9 @@
 .vscode-test/**
 .gitignore
 vsc-extension-quickstart.md
+images/Blue.png
+images/Green.png
+images/Orange.png
+images/Red.png
+images/example.png
+samples/**

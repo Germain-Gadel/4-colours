@@ -1,0 +1,22 @@
+/* 4 Colours sample: CSS */
+
+:root {
+    --accent: #fde90e;
+}
+
+.card > h2:hover,
+#main .title::before {
+    color: var(--accent);
+    margin: 0 auto 1.5rem;
+    font-weight: bold !important;
+}
+
+@media (max-width: 600px) {
+    .card {
+        display: none;
+    }
+}
+
+/* Empty rule on purpose: orange warning squiggle. */
+.empty {
+}
