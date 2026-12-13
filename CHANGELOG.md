@@ -4,6 +4,11 @@ All notable changes to the "4-colours" extension will be documented in this file
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.2.1] - 2026-12-13
+
+- README: new screenshots of the 1.2.0 colours
+- README: replaced retired shields.io marketplace badges
+
 ## [1.2.0] - 2026-12-13
 
 - Terminal: distinct bright ANSI colours; bright black is now readable on the background
