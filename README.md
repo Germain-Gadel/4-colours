@@ -7,22 +7,22 @@
 <p align="center">
   <!-- Version -->
   <a href="https://marketplace.visualstudio.com/items?itemName=gpem.4-colours">
-    <img alt="marketplace version" src="https://img.shields.io/visual-studio-marketplace/v/gpem.4-colours?color=02b3e9&style=for-the-badge">
+    <img alt="marketplace version" src="https://vsmarketplacebadges.dev/version/gpem.4-colours.svg?label=marketplace&color=02b3e9&style=for-the-badge">
   </a>
   <!-- Install -->
   <a href="https://marketplace.visualstudio.com/items?itemName=gpem.4-colours">
-    <img alt="install" src="https://img.shields.io/visual-studio-marketplace/i/gpem.4-colours?color=eb9022&style=for-the-badge">
+    <img alt="install" src="https://vsmarketplacebadges.dev/installs/gpem.4-colours.svg?color=eb9022&style=for-the-badge">
   </a>
   <!-- Downloads -->
   <a href="https://marketplace.visualstudio.com/items?itemName=gpem.4-colours">
-    <img alt="downloads" src="https://img.shields.io/visual-studio-marketplace/d/gpem.4-colours?color=23da1a&style=for-the-badge">
+    <img alt="downloads" src="https://vsmarketplacebadges.dev/downloads/gpem.4-colours.svg?color=41ce3c&style=for-the-badge">
   </a>
 </p>
 
 <p align="center">
   <!-- Rating -->
   <a href="https://marketplace.visualstudio.com/items?itemName=gpem.4-colours">
-    <img alt="rating" src="https://img.shields.io/visual-studio-marketplace/stars/gpem.4-colours?color=FF203B&style=for-the-badge">
+    <img alt="rating" src="https://vsmarketplacebadges.dev/rating-star/gpem.4-colours.svg?color=FF203B&style=for-the-badge">
   </a>
   <!-- License -->
   <a href="https://marketplace.visualstudio.com/items?itemName=gpem.4-colours">
